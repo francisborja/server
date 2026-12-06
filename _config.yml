@@ -1,56 +1,78 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
-title: FRNCS
-description: >- # this means to ignore newlines until "baseurl:"
-  frncs.cc
-domain: frncs.cc
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "frncs.cc" # the base hostname & protocol for your site, e.g. http://example.com
+name: Francis Borja
+markdown: kramdown
+permalink: /:title
 include: ["_pages"]
 
-# Build settings
-theme: minima
-plugins:
-  - jekyll-feed
+# seo
+title: FRNCS
+description: frncs.cc
+logo: /assets/logomark-color.png
 
+url: https://frncs.cc
+enforce_ssl: frncs.cc
+
+# post defaults
+defaults:
+  -
+    scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# sass
 sass:
-  load_paths:
-    - css
+  style: expanded
+  deploy_style: compressed
+  sass_dir: css
 
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+
+
+plugins:
+- jekyll
+- activesupport
+- github-pages-health-check
+- html-pipeline
+- jekyll-avatar
+- jekyll-coffeescript
+- jekyll-default-layout
+- jekyll-feed
+- jekyll-gist
+- jekyll-github-metadata
+- jekyll-mentions
+- jekyll-optional-front-matter
+- jekyll-paginate
+- jekyll-readme-index
+- jekyll-redirect-from
+- jekyll-relative-links
+- jekyll-sass-converter
+- jekyll-seo-tag
+- jekyll-sitemap
+- jekyll-swiss
+- jekyll-theme-architect
+- jekyll-theme-cayman
+- jekyll-theme-dinky
+- jekyll-theme-hacker
+- jekyll-theme-leap-day
+- jekyll-theme-merlot
+- jekyll-theme-midnight
+- jekyll-theme-minimal
+- jekyll-theme-modernist
+- jekyll-theme-primer
+- jekyll-theme-slate
+- jekyll-theme-tactile
+- jekyll-theme-time-machine
+- jekyll-titles-from-headings
+- jemoji
+- kramdown
+- liquid
+- listen
+- minima
+- nokogiri
+- rouge
+- ruby
+- safe_yaml
+- sass
+- sassc
+- guard-livereload
+- guard-jekyll
