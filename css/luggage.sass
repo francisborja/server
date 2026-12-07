@@ -31,38 +31,64 @@ body
   h1
     font-size: 2rem
     color: #F25E0D
-    font-weight: 700
+    font-weight: 900
     font-family: $sans
     display: block
     text-align: left
+    margin: 0
+
+  .textbox
+    display: block
+    background-color: lighten(#F25E0D, 40%)
+    width: fit-content
+    padding: 0.1rem 0.4rem
+    margin-bottom: 1rem
 
   h2
-    font-size: 0.8rem
-    color: #F25E0D
-    font-weight: 700
+    font-size: 0.6rem
+    color: #777
+    font-weight: 500
     font-family: $sans
     text-align: left
     line-height: 10%
     text-transform: uppercase
     letter-spacing: 10%
+    line-height: 1.5
+    margin: 0
 
   h3
     font-size: 2rem
     color: #222
-    font-weight: 700
+    font-weight: 900
     font-family: $sans
     text-align: left
+    line-height: 1
+    margin: 0
 
     a
       color: #222
+      text-decoration: underline solid 0.05rem #F25E0D
+      text-underline-offset: 0.25rem
 
   h4
-    font-size: 1.5rem
+    font-size: 1rem
     color: #222
     font-weight: 500
     font-family: $sans
     text-align: left
+    line-height: 1.5
 
+    .overline
+      position: relative
+      display: inline-block
+
+      &::before
+        content: ""
+        position: absolute
+        left: 0
+        right: 0
+        top: -0.6em
+        border-top: solid 0.2rem #F25E0D
   hr
     border-top: 0
     border-bottom: 0.4375rem solid $basecolor
