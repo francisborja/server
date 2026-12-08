@@ -3,8 +3,10 @@
 ---
 
 @import brand
+$font: Inter
 
 body
+  display: yes
   background-color: white
   isolation: isolate
 
@@ -23,47 +25,72 @@ body
   max-width: 25rem
 
   // vertically align element
-  top: 30%
+  top: 50%
   left: 50%
   position: absolute
-  transform: translate(-50%, -30%)
+  transform: translate(-50%, -50%)
 
-  h1
-    font-size: 2rem
-    color: #F25E0D
-    font-weight: 900
-    font-family: $sans
+  h0
+    font-size: 1.7rem
+    color: #777
+    font-weight: 800
+    font-family: $font
     display: block
     text-align: left
-    margin: 0
+    margin-bottom: 5
+
+  h1
+    font-size: 1rem
+    color: #F25E0D
+    font-weight: 800
+    font-family: $font
+    display: block
+    text-align: left
+    margin-bottom: 5  
+    text-transform: uppercase
+    letter-spacing: 8%
+    
+    .sideline
+      position: relative
+      display: inline-block
+      padding-left: 1.8em
+
+      &::before
+        content: ""
+        position: absolute
+        top: 50%
+        left: 0
+        height: 1cap
+        transform: translateY(-50%)
+        border-left: solid 20px #F25E0D
 
   .textbox
     display: block
-    background-color: lighten(#F25E0D, 40%)
+    background-color: lighten(#F25E0D, 45%)
     width: fit-content
-    padding: 0.1rem 0.4rem
-    margin-bottom: 1rem
+    padding: 0.05rem 0.3rem
+    margin-bottom: 0.6rem
 
   h2
     font-size: 0.6rem
     color: #555
     font-weight: 500
-    font-family: $sans
+    font-family: $font
     text-align: left
-    line-height: 10%
     text-transform: uppercase
-    letter-spacing: 10%
+    letter-spacing: 15%
     line-height: 1.5
     margin: 0
 
   h3
-    font-size: 2rem
+    font-size: 1.8rem
     color: #333
-    font-weight: 900
-    font-family: $sans
+    font-weight: 800
+    font-family: $font
     text-align: left
     line-height: 1
     margin: 0
+    letter-spacing: 2%
 
     a
       color: #333
@@ -72,9 +99,9 @@ body
 
   h4
     font-size: 1rem
-    color: #333
+    color: #777
     font-weight: 500
-    font-family: $sans
+    font-family: $font
     text-align: left
     line-height: 1.5
 
@@ -87,15 +114,5 @@ body
         position: absolute
         left: 0
         right: 0
-        top: -0.9em
-        border-top: solid 8px #F25E0D
-  hr
-    border-top: 0
-    border-bottom: 0.4375rem solid $basecolor
-    width: 9.375rem
-    margin-top: -0.625rem
-    margin-bottom: 2.5rem
-    margin-left: 0.625rem
-
-    @media screen and (max-width: $phone)
-      margin-top: 0.3125rem
+        top: -0.7em
+        border-top: solid 6px #F25E0D
